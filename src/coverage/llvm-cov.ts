@@ -404,9 +404,9 @@ export async function activate(context: vscode.ExtensionContext) {
     const adapter = new TestMateAdapter(log);
     const profile = testMate.createTestRunProfile(adapter);
     context.subscriptions.push(adapter, profile);
-    log.info('created adapter', adapter.label, adapter.kind, testMateExtensionId);
+    log.info('created adapter for lcov ', adapter.label, adapter.kind, testMateExtensionId);
   } else {
-    log.info('missing extension', testMateExtensionId);
+    log.info('missing lcov extension', testMateExtensionId);
   }
 }
 
